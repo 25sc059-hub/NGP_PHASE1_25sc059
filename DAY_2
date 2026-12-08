@@ -6,12 +6,34 @@ public class Main
 	}
 }
 
-2. UNIT  NUMBER
+2. UNIT DIGIT
 import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int a = sc.nextInt();
-        System.out.print("Result : "+(a%10));
+        System.out.print("Result:"+(a%10));
+    }
+}
+
+3. FLOAT NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        float a = sc.nextFloat();
+        System.out.print(a);
+        System.out.printf("\n%f",a);
+        System.out.printf("\nResult:%.2f",a);
+    }
+}
+
+4. CHARACTER INPUT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        char c = sc.next().charAt(0);
+        System.out.print(c);
     }
 }
