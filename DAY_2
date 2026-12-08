@@ -38,7 +38,7 @@ class Main{
     }
 }
 
-5 CHECK THE NUMBER IS 0
+5. CHECK THE NUMBER IS 0
 import java.util.*;
 class Main{
     public static void main(String[] args){
@@ -50,5 +50,48 @@ class Main{
         else{
             System.out.print("Not Equal");
         }
+    }
+}
+
+6. GREATEST OF TWO NUMBERS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        if(n>m)
+        System.out.print(n+"is greater");
+        else
+        System.out.printf("%d is greater",m);
+    }
+}
+
+7. NATURE OF NUMBERS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a>0)
+        System.out.println("Postive");
+        else if(a<0)
+        System.out.println("Negative");
+        else
+        System.out.println("Zero");
+        
+    }
+}
+
+8. DIVISIBLE BY 3
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        if(a%3==0)
+        System.out.println("DIVISIBLE BY 3");
+        else
+        System.out.println("NOT DIVISIBLE BY 3 AND REMAINDER IS "+(a%3));
     }
 }
