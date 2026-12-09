@@ -1,0 +1,209 @@
+1. RAILWAY TIME VALID CHECK
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int h = sc.nextInt();
+        int m = sc.nextInt();
+        int s = sc.nextInt();
+        if((h>=0 && h<=23) && (m>=0 && m<=59) && (s>=0 && s<=59))
+        System.out.print("VALID");
+        else
+        System.out.print("INVALID");
+    }
+}
+
+2. SWITCH CASE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        switch(n)
+        {
+            case 1:
+                System.out.print("CSE");
+                break;
+            case 2:
+                System.out.print("EEE");
+                break;
+            case 3:
+                System.out.print("CSBS");
+                break;
+            case 4:
+                System.out.print("CS");
+                break;
+            case 5:
+                System.out.print("AIML");
+                break;
+            default:
+            System.out.print("INVALID");
+        }
+    }
+}
+
+3. MINI CALCULATOR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        char ch = sc.next().charAt(0);
+        switch(ch)
+        {
+            case '+':
+                System.out.print(n+m);
+                break;
+            case '-':
+                System.out.print(n-m);
+                break;
+            case '*':
+                System.out.print(n*m);
+                break;
+            case '/':
+                System.out.print(n/m);
+                break;
+            case '%':
+                System.out.print(n%m);
+                break;
+            default:
+            System.out.print("INVALID");
+        }
+    }
+}
+
+4. FOR LOOP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        for(int i=n;i<=m;i++)
+        System.out.print(i+" ");
+    }
+}
+
+5. FACTORS OF GIVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=1;i<=n;i++)
+        if(n%i==0)
+        System.out.print(i+" ");
+    }
+}
+
+6. FACTORIAL OF A GIVEN NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int fact = 1;
+        for(int i=1;i<=n;i++){
+            fact*=i;
+        }
+        System.out.print(fact);
+    }
+}
+
+7. MULTIPLICATION TABLE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = sc.nextInt();
+        for(int i=1;i<=n;i++)
+        System.out.println(i+"*"+a+"="+i*a);
+    }
+}
+
+8. WITHOUT USING '*' IN MULTIPLICATION TABLE
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = sc.nextInt();
+        int ans = 0;
+        for(int i=1;i<=n;i++){
+            ans = ans+a;
+            System.out.println(i+"*"+a+"="+ans);
+        }
+    }
+}
+
+9. NUMBER OF DIGITS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int count=0;
+        while(n!=0){
+            n = n/10;
+            count++;
+        }
+        System.out.println("Number of digits : "+count);
+    }
+}
+
+10. SUM OF DIGITS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0,d;
+        while(n!=0)
+        {
+            d = n%10;
+            sum = sum + d;
+            n = n/10;
+        }
+        System.out.println(sum);
+    }
+}
+
+11. REVERSE THE INTEGER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = 0,d;
+        while(n!=0){
+            d = n%10;
+            ans = ans*10+d;
+            n = n/10;
+        }
+        System.out.println(ans);
+    }
+}
+
+12. OCCURANCE OF A SPECIFIC NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int a = sc.nextInt();
+        int acc = 0;
+        while(n!=0)
+        {
+            int d = n%10;
+            if(d==a){
+                acc++;
+            }
+            n = n/10;
+        }
+        System.out.println(acc);
+    }
+}
+
+13. 
