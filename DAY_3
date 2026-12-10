@@ -205,5 +205,3 @@ class Main{
         System.out.println(acc);
     }
 }
-
-13. 
