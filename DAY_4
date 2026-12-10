@@ -224,4 +224,144 @@ class Main
 **   **
 *    *
 
-12. 
+12. COMBINATION OF 2 (HALF DIAMOND)
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n-1;r++,System.out.println()){
+            for(c=0;c<=r;c++)
+            System.out.print("*");
+        }
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<n-r;c++)
+            System.out.print("*");
+        }
+    }
+}
+//OUTPUT
+*
+**
+***
+****
+*****
+****
+***
+**
+*
+
+13. BUTTERFLY PATTERN
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n-1;r++,System.out.println()){
+            for(c=0;c<=r;c++)
+            System.out.print("*");
+            for(c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<=r;c++)
+            System.out.print("*");
+        }
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<n-r;c++)
+            System.out.print("*");
+            for(c=0;c<=r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<=r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<n-r;c++)
+            System.out.print("*");
+        }
+    }
+}
+
+14. HOLLOW DIAMOND PATTERN 
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n-1;r++,System.out.println()){
+            for(c=0;c<n-r;c++)
+            System.out.print("*");
+            for(c=0;c<=r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<=r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<n-r;c++)
+            System.out.print("*");
+        }
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<=r;c++)
+            System.out.print("*");
+            for(c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<n-r-1;c++)
+            System.out.print(" ");
+            for(c=0;c<=r;c++)
+            System.out.print("*");
+        }
+    }
+}
+
+15. ROW NUMBERS BASE 1
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<n;c++)
+            System.out.print(r+1);
+        }
+    }
+}
+
+16. ROW NUMBERS BASE 2
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<=r;c++)
+            System.out.print(r+1);
+        }
+    }
+}
+
+17. COLUMN NUMBERS BASE 3
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int c,r;
+        for(r=0;r<n;r++,System.out.println()){
+            for(c=0;c<n-r;c++)
+            System.out.print(c+1);
+        }
+    }
+}
