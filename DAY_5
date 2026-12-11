@@ -74,14 +74,19 @@ organized in a systematic manner.
 and access this data efficiently, it must be arranged in an organized way.  
 • The method of organizing and managing data in memory is called a Data 
 Structure. 
+
 Definition: 
 A Data Structure is a way of organizing, storing, and managing data in memory 
 so that it can be accessed and modified efficiently. 
+
+
 Array 
 The most basic and widely used data structure is the Array. 
+
 What is an Array? 
 An array is a collection of elements of the same data type stored in 
 contiguous memory locations.
+
 Scalar Variable 
 A scalar variable can store only one value. 
 int n; 
@@ -101,10 +106,154 @@ Array
 int a[]=new int[5]; 
 One character 
 Stores 5 integer values using a single variable name.
+
 Advantages of Array 
 1. Stores multiple values using one variable name.  
 2. Memory is allocated continuously.  
 3. Easy access using index values.  
 4. Reduces the number of variables.  
+
 Syntax: 
 datatype arrayname[]=new datatype[];
+
+5. PRINT THE ARRAY ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i] = sc.nextInt();
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+        
+    }
+}
+
+6. SUM OF ARRAY ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        {
+            arr[i] = sc.nextInt();
+            sum = sum+arr[i];
+        }
+        System.out.print(sum);
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5 
+//15
+
+7. COUNT ODD AND EVEN 
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int odd = 0;
+        int even = 0;
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%2==0)
+            even++;
+            else
+            odd++;
+        }
+        System.out.println("Even="+even);
+        System.out.println("Odd="+odd);
+    }
+}
+
+8. SWAPPING ELEMENTS USING TEMP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        int temp = a;
+        a = b;
+        b = temp;
+        System.out.print("a="+a+" b="+b);
+    }
+}
+
+9. SWAPPING ELEMENTS WITHOUT USING TEMP
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a=a+b;
+        b=a-b;
+        a=a-b;
+        System.out.print("a="+a+" b="+b);
+    }
+}
+
+10. SWAPPING ELEMENTS USING XOR
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        a=a^b;
+        b=a^b;
+        a=a^b;
+        System.out.print("a="+a+" b="+b);
+    }
+}
+
+11. REVERSE THE ARRAY ELEMENTS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        for(int i=n-1;i>=0;i--)
+        System.out.print(arr[i]+" ");
+        
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5 
+//5 4 3 2 1
+
+12. PRINT THE ELEMENTS DIVISIBLE BY 3 & 2 AND SUM
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            if(arr[i]%3==0 && arr[i]%2==0){
+                sum=sum+arr[i];
+            }
+        }
+        System.out.println("Sum="+sum);
+    }
+}
+//OUTPUT
+5
+6 12 2 4 18  (6+12+18)
+//36
+
+13. 
