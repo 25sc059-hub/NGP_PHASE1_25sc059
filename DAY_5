@@ -234,26 +234,87 @@ class Main{
 1 2 3 4 5 
 //5 4 3 2 1
 
-12. PRINT THE ELEMENTS DIVISIBLE BY 3 & 2 AND SUM
+12. PRINT THE ELEMENTS DIVISIBLE BY 3 & 2 AND SUM,COUNT,AVERAGE(SUM/COUNT) AND PRINT .2F
 import java.util.*;
 class Main{
     public static void main(String[] args){
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        int sum = 0;
-        int arr[]=new int[n];
+        int arr[] = new int[n];
+        int sum=0,c=0;
         for(int i=0;i<n;i++){
             arr[i]=sc.nextInt();
-            if(arr[i]%3==0 && arr[i]%2==0){
+            if(arr[i]%2==0 && arr[i]%3==0){
                 sum=sum+arr[i];
+                c++;
             }
         }
-        System.out.println("Sum="+sum);
+        System.out.println("Sum = "+sum);
+        System.out.println("Count = "+c);
+        float ans = (float)sum/c;                    //format specifier
+        System.out.printf("Average = %.2f",ans);
     }
 }
 //OUTPUT
 5
-6 12 2 4 18  (6+12+18)
-//36
+6 12 2 4 18
+//Sum = 36
+//Count = 3
+//Average =12.00 
 
-13. 
+13. REVERSE AN ARRAY IN PROPER MANNER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++)
+        arr[i]=sc.nextInt();
+        int s=0;
+        int e=n-1;
+        while(s<e){
+            int temp = arr[s];
+            arr[s] = arr[e];
+            arr[e] = temp;
+            s++;
+            e--;
+        }
+        for(int i=0;i<n;i++)
+        System.out.print(arr[i]+" ");
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5
+//5 4 3 2 1 
+
+14. CHECK FOR THE ELEMENT
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i] = sc.nextInt();
+        }
+        int key = sc.nextInt();
+        int flag=0;
+        for(int i=0;i<n;i++){
+            if(arr[i]==key)
+            flag++;
+        }
+        System.out.println("Flag = "+flag);
+        if(flag!=0)
+        System.out.print("Element found");
+        else
+        System.out.print("Element not found");
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5 
+4
+Flag = 1
+Element found
