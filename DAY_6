@@ -1,0 +1,54 @@
+1. FIND THE MISSING ELEMENT IN AN ARRAY
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        int arr[]=new int[n];
+        for(int i=0;i<n-1;i++){
+            arr[i]=sc.nextInt();
+            sum = sum+arr[i];
+        }
+        int total = n*(n+1)/2;
+        int miss = total-sum;
+        System.out.print(miss);
+    }
+}
+//OUTPUT
+5
+1 3 4 5
+//2
+
+2. FIND THE SINGLE NUMBER
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum=0;
+        int arr[]=new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+            sum = sum^arr[i];
+        }
+        System.out.print(sum);
+    }
+}
+//OUTPUT
+5
+2 3 2 4 3
+//4
+
+3. RUNNING SUM OF 1-D ARRAY
+class Solution {
+    public int[] runningSum(int[] nums) {
+        int n = nums.length;
+        for(int i=1;i<n;i++)
+        nums[i]=nums[i-1]+nums[i];
+        return nums;
+    }
+}
+//OUTPUT
+num = [1,2,3,4]
+//[1,3,6,10]
