@@ -1,0 +1,261 @@
+1. GET & PRINT THE STRING
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        System.out.print(s);
+    }
+ }
+
+2. NUMBER OF CHARACTERS IN A STRING(str->char)
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int c=0;
+        for(char ch:s.toCharArray())
+        c++;
+        System.out.print(c);
+    }
+ }
+//OUTPUT
+HI
+//2
+
+3. NUMBER OF WORDS IN A SENTENCE
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int w=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch==' ')
+            w++;
+        }
+        System.out.print("Number of words : "+(w+1));
+    }
+ }
+//OUTPUT
+HI A B C D
+//5
+
+4. NUMBER OF WORDS IN A SENTENCE USING TRIM
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().trim();        //it avoids the leading and trailing errors
+        int w=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch==' ')
+            w++;
+        }
+        System.out.print("Number of words : "+(w+1));
+    }
+ }
+
+5. COUNT THE VOWELS IN A SENTENCE(NORMAL METHOD)
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int c=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'||ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            c++;
+        }
+        System.out.print("Number of vowels : "+c);
+    }
+ }
+//OUTPUT
+Hello All
+Number of vowels : 3
+
+6. COUNT THE VOWELS USING TOUPPERCASE METHOD    //ALSO USE TOLOWERCASE(a,e,i,o,u)
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine().toUpperCase();
+        int c=0;
+        for(char ch:s.toCharArray())
+        {
+            if(ch=='A'||ch=='E'||ch=='I'||ch=='O'||ch=='U')
+            c++;
+        }
+        System.out.print("Number of vowels : "+c);
+    }
+ }
+
+7. CONVERTS THE UPPERCASE INTO LOWERCASE
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+            ch = (char)(ch+32);                //A=65,a=97  97-65=32  A+32=a
+            System.out.print(ch);
+        }
+    }
+ }
+//OUTPUT
+HELLO
+//hello
+
+8. CONVERTS THE LOWERCASE INTO UPPERCASE
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+            ch = (char)(ch-32);                //a=97,A=65  97-65=32  a-32=A
+            System.out.print(ch);
+        }
+    }
+ }
+//OUTPUT
+hello
+//HELLO
+
+9. LOWERCSE TO UPPERCASE & UPPERCASE TO LOWERCASE
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+            if(ch>='A' && ch<='Z')
+            System.out.print((char)(ch+32));
+            else if(ch>='a' && ch<='z')
+            System.out.print((char)(ch-32));
+            else
+            System.out.print(ch);
+        }
+    }
+ }
+//OUTPUT
+Hello All
+//hELLO aLL
+
+10. UPPER TO LOWER & LOWER TO UPPER (USING ASCII VALUES)
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        for(char ch:s.toCharArray())
+        {
+            if(ch>=65 && ch<=90)
+            System.out.print((char)(ch+32));
+            else if(ch>=97 && ch<=122)
+            System.out.print((char)(ch-32));
+            else
+            System.out.print(ch);
+        }
+    }
+ }
+//OUTPUT
+Hello All
+//hELLO aLL
+
+11. REVERSE A STRING
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev = " ";
+        for(char ch:s.toCharArray())
+        rev = ch+rev;
+        System.out.print(rev);
+    }
+ }
+//OUTPUT
+HELLO
+//OLLEH
+
+12. REMOVES DUPLICATES AND PRINTS THE NON DUPLICATES IN ALPHABETICAL ORDER
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch:s.toCharArray())
+        {
+            
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]==1)
+            System.out.print((char)(i));
+        }
+    }
+ }
+//OUTPUT
+VARSHINI
+//AHNRSV
+
+13. PTINTS THE COUNT OF CHARACTERS IN A STRING
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int arr[] = new int[256];
+        for(char ch:s.toCharArray())
+        {
+            
+            arr[ch]++;
+        }
+        for(int i=0;i<256;i++)
+        {
+            if(arr[i]>0)
+            System.out.println((char)(i)+":"+arr[i]);
+        }
+    }
+ }
+//OUTPUT
+AAABBC
+//A:3
+//B:2
+//C:1
+
+14. CHECKS THE STRING IS PALINDROME OR NOT
+ import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String rev = "";
+        for(char ch:s.toCharArray())
+        {
+            rev = ch+rev;
+        }
+        
+        if(rev.equals(s)){
+            System.out.print(rev+" is Palindrome");
+        }
+        else{
+            System.out.print(rev+" is Not palindrome");
+        }
+    }
+ }
+//OUTPUT
+MALAYALAM
+//MALAYALAM is Palindrome
+
+15. 
