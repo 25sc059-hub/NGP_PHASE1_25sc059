@@ -258,4 +258,77 @@ AAABBC
 MALAYALAM
 //MALAYALAM is Palindrome
 
-15. 
+15. REVERSE EACH WORD IN A SENTENCE
+import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        String result = "";
+        String b[] = s.split(" ");
+        for(String w:b)
+        {
+            String rev = "";
+            for(char ch:w.toCharArray())
+            rev = ch+rev;
+            result = result+rev+" ";
+        }
+        System.out.print(result.trim());
+    }
+ }
+//OUTPUT
+owl of wisdom
+//lwo fo modsiw 
+
+16. APPEND TWO STRINGS
+import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s1 = sc.nextLine();
+        String s2 = sc.nextLine();
+        StringBuilder obj = new StringBuilder(s1);
+        obj.append(s2);
+        System.out.print(obj);
+    }
+ }
+//OUTPUT
+friend
+ship
+//friendship
+
+17. REMOVES THE PARTICULAR PART
+import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int a = sc.nextInt();
+        int b = sc.nextInt();
+        StringBuilder obj = new StringBuilder(s);
+        obj.delete(a,b);
+        System.out.print(obj);
+    }
+ }
+//OUTPUT
+VARSHINI S
+5
+8
+//VARSH S
+
+18. DELETE A PARTICULAR CHARACTER USING INDEX
+import java.util.*;
+ class Main{
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        String s = sc.nextLine();
+        int ch = sc.nextInt();
+        StringBuilder obj = new StringBuilder(s);
+        obj.deleteCharAt(ch);
+        System.out.print(obj);
+    }
+ }
+//OUTPUT
+VARSHINI
+5
+//VARSHNI
