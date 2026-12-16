@@ -10,7 +10,7 @@ class Main{
 }
 
 2. DEFAULT CONSTRUCTOR VALUES
-class Main{
+class Main{ 
     int rollno;                                //0
     String name;                               //null
     Main(){
@@ -121,5 +121,51 @@ public class Main{
         float n = obj.nextFloat();
         Main obj1 = new Main(p,r,n);
         obj1.SICalculator();
+    }
+}
+
+7. METHOD WITH NO ARGUMENT AND NO RETURN TYPE(PERFECT SQUARE)
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x=0;
+        for(int i=1;i<=n;i++){
+            if(i*i==n){
+                x=1;
+                System.out.print("Perfect Square");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perfect Square");
+    }
+    public static void main (String[] args) {
+        Main obj = new Main();
+        obj.ps();
+    }
+}
+
+8. METHOD WITH NO ARGUMENT AND NO RETURN TYPE(PERFECT CUBE)
+import java.util.*;
+class Main{
+    void ps(){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int x=0;
+        for(int i=1;i<=n;i++){
+            if(i*i*i==n){
+                x=1;
+                System.out.print("Perfect Cube");
+                break;
+            }
+        }
+        if(x==0)
+        System.out.print("Not a Perfect Cube");
+    }
+    public static void main (String[] args) {
+        Main obj = new Main();
+        obj.ps();
     }
 }
