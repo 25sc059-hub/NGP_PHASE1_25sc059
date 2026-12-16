@@ -1,0 +1,125 @@
+1. NORMAL CONSTRUCTOR PROGRAM
+class Main{
+    Main(){
+        System.out.println("Constructor class");
+    }
+    public static void main(String[] args){
+        Main obj = new Main();
+        System.out.println("Inside main method value");
+    }
+}
+
+2. DEFAULT CONSTRUCTOR VALUES
+class Main{
+    int rollno;                                //0
+    String name;                               //null
+    Main(){
+        System.out.print(rollno+" "+name);     //0 null
+    }
+    public static void main(String[] args){
+        Main obj = new Main();
+    }
+}
+//OUTPUT
+0 null
+
+3. PARAMETERIZED CONSTRUCTOR
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno = r;
+        this.name = n;
+        System.out.print(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+    }
+}
+//OUTPUT
+59 varsh
+//59  varsh
+
+4. PRINTS THE ALLOCATED DEFAULT VALUE(COPY CONSTRUCTOR)
+import java.util.*;
+class Main{
+    int rollno;
+    String name;
+    Main(int r,String n){
+        this.rollno = r;
+        this.name = n;
+    }
+    Main(Main obj1){
+        obj1.rollno = 59;
+        obj1.name = "Varshini";
+    }
+    void display(){
+        System.out.println(rollno+" "+name);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        int r = obj.nextInt();
+        String n = obj.nextLine();
+        Main obj1 = new Main(r,n);
+        Main obj2 = new Main(obj1);
+        obj1.display();
+    }
+}
+//OUTPUT
+01 VARSHA
+//59  Varshini
+
+5. CALCULATE THE AREA OF THE RECTANGLE(USING CONSTRUCTORS)
+import java.util.*;
+class Main{
+    float length;
+    float breadth;
+    Main(float l,float b){
+        this.length = l;
+        this.breadth = b;
+    }
+    void area(){
+        System.out.print("Area: "+(length*breadth));
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float l = obj.nextFloat();
+        float b = obj.nextFloat();
+        Main obj1 = new Main(l,b);
+        obj1.area();
+    }
+}
+//OUTPUT
+12 4
+//48.0
+
+6. CALCULATE THE SIMPLE INTEREST
+import java.util.*;
+public class Main{
+    float principle;
+    float rate;
+    float years;
+    float si;
+    Main(float p,float r,float n){
+        this.principle = p;
+        this.rate = r;
+        this.years = n;
+    }
+   
+    void SICalculator(){
+        si = (principle*years*rate)/100;
+        System.out.println("Simple Interest is : "+si);
+    }
+    public static void main (String[] args) {
+        Scanner obj = new Scanner(System.in);
+        float p = obj.nextFloat();
+        float r = obj.nextFloat();
+        float n = obj.nextFloat();
+        Main obj1 = new Main(p,r,n);
+        obj1.SICalculator();
+    }
+}
