@@ -1,0 +1,171 @@
+1. SINGLE INHERITANCE
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        Father f = new Father();
+        Grandfather g = new Grandfather();
+        f.gen1();
+        f.gen2();
+        g.gen1();
+    }
+}
+//OUTPUT
+Silver
+Gold
+Silver
+
+2. MULTILEVEL INHERITANCE
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen2()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Multilevel inheritance");
+        System.out.println("Son's properties");
+        Son s = new Son();
+        s.gen1();
+        s.gen2();
+        s.gen3();
+        System.out.println("Father's properties");
+        Father f = new Father();
+        f.gen1();
+        f.gen2();
+        System.out.println("Grandfather's properties");
+        Grandfather g = new Grandfather();
+        g.gen1();
+    }
+}
+//OUTPUT
+Multilevel inheritance
+Son's properties
+Silver
+Gold
+Diamond
+Father's properties
+Silver
+Gold
+Grandfather's properties
+Silver
+
+3. HIRARCHICAL INHERITANCE
+class Father
+{
+    void genZ()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father
+{
+    void genA()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Daughter extends Father
+{
+    void genB()
+    {
+        System.out.println("Platinum");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Hierarchical inheritance");
+        System.out.println("Father's properties");
+        Father f = new Father();
+        f.genZ();
+        System.out.println("Son's properties");
+        Son s = new Son();
+        s.genA();
+        s.genZ();
+        System.out.println("Daughter's properties");
+        Daughter d = new Daughter();
+        d.genB();
+        d.genZ();
+    }
+}
+
+4. HYBRID INHERITANCE(COMBINATION OF MULTILEVEL AND SINGLE INHERITANCE)
+class Grandfather
+{
+    void gen1()
+    {
+        System.out.println("Silver");
+    }
+}
+class Father extends Grandfather
+{
+    void gen21()
+    {
+        System.out.println("Gold");
+    }
+}
+class Son extends Father
+{
+    void gen3()
+    {
+        System.out.println("Diamond");
+    }
+}
+class Mother extends Father
+{
+    void gen22()
+    {
+        System.out.println("Cash");
+    }
+}
+class Main{
+    public static void main (String[] args) {
+        System.out.println("Hybrid inheritance");
+        System.out.println("Grandfather's properties");
+        Grandfather g = new Grandfather();
+        g.gen1();
+        System.out.println("Mother's properties");
+        Mother m = new Mother();
+        m.gen1();
+        m.gen21();
+        m.gen22();
+        System.out.println("Father's properties");
+        Father f = new Father();
+        f.gen1();
+        f.gen21();
+        System.out.println("Son's properties");
+        Son s = new Son();
+        s.gen1();
+        s.gen21();
+        s.gen3();
+    }
+}
+
+5. 
