@@ -1,0 +1,239 @@
+1. ARRAYLIST (ACCEPTS ALL DATA TYPES)
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayList obj = new ArrayList();            //any datatype(string,int,char)
+        obj.add(10);
+        obj.add(20);
+        obj.add(8.9);
+        obj.add('a');
+        obj.add("hello");
+        System.out.print(obj);
+    }
+}
+//OUTPUT
+//[10, 20, 8.9, a, hello]
+
+2. ARRAYLIST (ACCPETS ONLY THE INTEGERS)
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        obj.add(10);
+        obj.add(20);
+        System.out.print(obj);
+    }
+}
+//OUTPUT
+//[10, 20]
+
+3. ARRAYLIST (GENERIC TYPE)
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.print(obj);
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5
+//[1, 2,  3, 4, 5]
+
+4. OPERATION ON PARTICULAR ELEMENT IN ARRAYLIST
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);                              //add 50 at 1st index
+        System.out.println(obj);
+        System.out.println(obj.get(3));             //prints the 3rd index value
+        obj.set(1,100);                             //modify 1st index value to 100
+        System.out.println(obj);
+        obj.remove(2);                              //removes the 2nd index value
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));           //the element 100 removes wihtout using index value
+        System.out.println(obj);
+        System.out.println(obj.size());             //prints the size of array
+        System.out.println(obj.contains(30));       //checks for the element 30
+        System.out.println(obj.contains(20));       //checks for the element 20
+        obj.clear();                                //clears the whole array
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());          //checks for the array is empty or not
+    }
+}
+//OUTPUT
+5
+10 20 30 40 50
+//[10, 20, 30, 40, 50]
+//[10, 50, 20, 30, 40, 50]
+//30
+//[10, 100, 20, 30, 40, 50]
+//[10, 100, 30, 40, 50]
+//[10, 30, 40, 50]
+//4
+//true
+//false
+//[]
+//true
+
+5. PRINTS THE PARTICULAR VALUE'S 1ST AND LAST INDEX
+import java.util.*;
+class Main
+{
+    public static void main(String[] args)
+    {
+        ArrayList<Integer> obj = new ArrayList<Integer>();
+        Scanner sc = new Scanner(System.in);
+        int i,n;
+        n = sc.nextInt();
+        for(i=0;i<n;i++)
+        obj.add(sc.nextInt());
+        System.out.println(obj);
+        obj.add(1,50);                              //add 50 at 1st index
+        System.out.println(obj);
+        System.out.println(obj.get(3));             //prints the 3rd index value
+        obj.set(1,100);                             //modify 1st index value to 100
+        System.out.println(obj);
+        obj.remove(2);                              //removes the 2nd index value
+        System.out.println(obj);
+        obj.remove(Integer.valueOf(100));           //the element 100 removes wihtout using index value
+        System.out.println(obj);
+        System.out.println(obj.size());             //prints the size of array
+        System.out.println(obj.contains(30));       //checks for the element 30
+        System.out.println(obj.contains(20));       //checks for the element 20
+        System.out.println(obj);
+        System.out.println(obj.isEmpty());          //checks for the array is empty or not
+        System.out.println(obj.indexOf(10));        //the element 10's 1st index
+        System.out.println(obj.lastIndexOf(10));    //the element 10's last index 
+    }
+}
+//OUTPUT
+5
+10 20 30 40 10
+//[10, 20, 30, 40, 10]
+//[10, 50, 20, 30, 40, 10]
+//30
+//[10, 100, 20, 30, 40, 10]
+//[10, 100, 30, 40, 10]
+//[10, 30, 40, 10]
+//4
+//true
+//false
+//[10, 30, 40, 10]
+//false
+//0
+//3
+
+6. LINKEDLIST
+import java.util.*;
+class main{
+    public static void main(String[] args)
+    {
+        LinkedList obj = new LinkedList();
+        obj.add(10);
+        obj.add(20);
+        System.out.println("List: "+obj);
+        obj.addFirst(5);
+        System.out.println("After addFirst(): "+obj);
+        obj.addLast(30);
+        System.out.println("After addLast(): "+obj);
+        System.out.println("Element at index 1: "+obj.get(1));
+        System.out.println("getFirst(): "+obj.getFirst());
+        System.out.println("getLast(): "+obj.getLast());
+        obj.set(1,100);
+        System.out.println("Modify the 1st index element with 100: "+obj);
+        obj.remove(2);
+        System.out.println("After removes 2nd index value: "+obj);
+        obj.removeFirst();
+        System.out.println("removeFirst(): "+obj);
+        obj.removeLast();
+        System.out.println("removeLast(): "+obj);
+        System.out.println("Checks for the value 100: "+obj.contains(100));
+        System.out.println("Size of array: "+obj.size());
+        obj.clear();
+        System.out.println("clear(): "+obj);
+        System.out.println("List is empty: "+obj.isEmpty());
+    }
+}
+
+7. PRINT THE STUDENT MARKS, SUM & AVG
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        ArrayList<Integer> o = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum =0;
+        for(int i=0;i<n;i++){
+            o.add(sc.nextInt());
+        }
+        for(int marks:o){
+            sum=sum+marks;
+        }
+        System.out.println("Total Marks: "+sum);
+        double avg = (double)(sum/n);
+        System.out.println("Average Marks: "+avg);
+   
+    }
+}
+
+8. CALCULATE DISCOUNT AND PRINT THE FINAL BILL AMOUNT
+import java.util.*;
+class Student{
+    public static void main (String[] args) {
+        ArrayList<Integer> o = new ArrayList();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int tp =0;
+        double dis=0,fin=0;
+        for(int i=0;i<n;i++){
+            o.add(sc.nextInt());
+        }
+        for(int prices:o){
+            tp=tp+prices;
+        }
+        System.out.println("Total Price:Rs. "+tp);
+        if (tp<1000){
+            System.out.println("No Discount");
+        }
+        else if(tp>=1000 && tp<3000){
+            System.out.println("Discount: 10%");
+             dis = tp*0.1;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        else if(tp>=3000 && tp<5000){
+            System.out.println("Discount: 15%");
+             dis = tp*0.15;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        else{
+            System.out.println("Discount: 20%");
+             dis = tp*0.20;
+            System.out.println("Discount Amount:Rs. "+(int)dis);
+        }
+        fin = tp-dis;
+        System.out.println("Final Bill Amount:Rs. "+(int)fin);
+    }
+}
+
+9. 
