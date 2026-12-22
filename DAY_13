@@ -1,0 +1,190 @@
+1. HASHSET
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        HashSet<Integer> set = new HashSet<>();
+        set.add(10);
+        set.add(20);
+        set.add(10);
+        set.add(30);
+        set.add(12);
+        System.out.print(set+" ");
+    }
+}
+//OUTPUT
+//[20, 10, 12, 30]
+
+2. LINKEDHASHSET
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedHashSet<Integer> set = new LinkedHashSet<>();
+        set.add(10);
+        set.add(20);
+        set.add(10);
+        set.add(30);
+        set.add(12);
+        System.out.print(set+" ");
+    }
+}
+//OUTPUT
+//[10, 20, 30, 12]
+
+3. TREESET
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        TreeSet<Integer> set = new TreeSet<>();
+        set.add(10);
+        set.add(20);
+        set.add(10);
+        set.add(30);
+        set.add(12);
+        System.out.print(set+" ");
+    }
+}
+//OUTPUT
+//[10, 12, 20, 30]
+
+4. HASHSET OPERATIONS PROGRAM
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        HashSet<Integer> hs = new HashSet<>();
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        Iterator<Integer> it = hs.iterator();
+        while(it.hasNext()){
+            System.out.println("The element: "+ it.next());
+        }
+        System.out.println("After adding elements: "+hs);
+        hs.remove(10);
+        System.out.println("After removing 10: "+hs);
+        System.out.println("Check for the element 20: "+hs.contains(20));
+        System.out.println("Size of the set: "+hs.size());
+        System.out.println("Checks the set is empty: "+hs.isEmpty());
+        hs.clear();
+        System.out.println("After clear(),The Set is empty: "+hs);
+        System.out.println("Second set...");
+        hs.add(10);
+        hs.add(20);
+        System.out.println("After adding elements in the set1: "+hs);
+        HashSet<Integer> hs2 = new HashSet<>();
+        hs2.add(20);
+        hs2.add(30);
+        System.out.println("After adding elements in the set2: "+hs2);
+        hs.addAll(hs2);
+        System.out.println("set1 After addAll(): "+hs);
+        hs.removeAll(hs2);
+        System.out.println("set1 After remove set2: "+hs);
+        hs.retainAll(hs2);
+        System.out.println("set1 After retain: "+hs);
+        hs.add(10);
+        hs.add(20);
+        hs.add(30);
+        System.out.println("set1 After adding elements again: "+hs);
+    }
+}
+
+5. LINKED HASHSET OPERATIONS PROGRAM
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        LinkedHashSet<Integer> lhs = new LinkedHashSet<>();
+        lhs.add(10);
+        lhs.add(20);
+        lhs.add(30);
+        Iterator<Integer> it = lhs.iterator();
+        while(it.hasNext()){
+        System.out.println("The element: "+ it.next());
+        }
+        System.out.println("After adding the elements: "+lhs);
+        lhs.remove(10);
+        System.out.println("After remove 10: "+lhs);
+        System.out.println("Check for the element 20: "+lhs.contains(20));
+        System.out.println("Size of the set: "+lhs.size());
+        System.out.println("Checks the set is empty: "+lhs.isEmpty());
+        lhs.clear();
+        System.out.println("After clear(): "+lhs);
+        System.out.println("New set");
+        lhs.add(10);
+        lhs.add(20);
+        System.out.println("Set1 after adding elements: "+lhs);
+        LinkedHashSet<Integer> lhs2 = new LinkedHashSet<>();
+        lhs2.add(20);
+        lhs2.add(30);
+        System.out.println("Set2 after adding elements: "+lhs2);
+        lhs.addAll(lhs2);
+        System.out.println("Set1 after add Set2: "+lhs);
+        lhs.removeAll(lhs2);
+        System.out.println("After removing the elements of set2: "+lhs);
+        lhs.retainAll(lhs2);
+        System.out.println("After the retain of set2: "+lhs);
+    }
+}
+
+6. TREESET OPERATIONS
+import java.util.*;
+class Main{
+    public static void main(String[] args){
+        TreeSet<Integer> ts = new TreeSet<>();
+        ts.add(30);
+        ts.add(10);
+        ts.add(20);
+        Iterator<Integer> it = ts.iterator();
+        while(it.hasNext()){
+            System.out.println("The element: "+it.next());
+        }
+        System.out.println("After adding the elements: "+ts);
+        ts.remove(10);
+        System.out.println("After removing the element 10: "+ts);
+        System.out.println("Checks for the element 20: "+ts.contains(20));
+        System.out.println("Size of the tree set: "+ts.size());
+        System.out.println("Checks for the set is empty: "+ts.isEmpty());
+        ts.clear();
+        System.out.println("After performing clear(): "+ts);
+        System.out.println("Second set...");
+        ts.add(10);
+        ts.add(20);
+        System.out.println("Set1 elements: "+ts);
+        TreeSet<Integer> ts2 = new TreeSet<>();
+        ts2.add(20);
+        ts2.add(30);
+        System.out.println("Set2 elements: "+ts2);
+        ts.addAll(ts2);
+        System.out.println("After adding the elements of se1 & set2: "+ts);
+        ts.removeAll(ts2);
+        System.out.println("After removing the elements of set2: "+ts);
+        ts.retainAll(ts2);
+        System.out.println("After retain: "+ts);
+        System.out.println("Third set for performing iterator and other operations");
+        ts.add(30);
+        ts.add(10);
+        ts.add(20);
+        Iterator<Integer> it1 = ts.iterator();
+        while(it1.hasNext()){
+            System.out.println("Element: "+it1.next());
+        }
+        System.out.println("The new set after adding elements: "+ts);
+        System.out.println("First element in the set: "+ts.first());
+        System.out.println("Last element in the set: "+ts.last());
+        System.out.println("Greatest following element after 20: "+ts.higher(20));
+        System.out.println("Lowest following element of 20: "+ts.lower(20));
+        System.out.println("Nearest high value of 15: "+ts.ceiling(15));
+        System.out.println("Nearest low value of 25: "+ts.floor(15));
+        System.out.println("Returns & Removes the first smallest element: "+ts.pollFirst());
+        System.out.println("Set after pollFirst(): "+ts);
+        System.out.println("Removes and returns the largest element: "+ts.pollLast());
+        System.out.println("Set after pollLast(): "+ts);
+        ts.add(10);
+        ts.add(20);
+        ts.add(30);
+        ts.add(40);
+        System.out.println("Tree set: "+ts);
+        System.out.println("Reversing the Tree Set: "+ts.descendingSet());
+        System.out.println("View the elements within the specified range: "+ts.subSet(10, 30));
+    }
+}
+
+7. 
