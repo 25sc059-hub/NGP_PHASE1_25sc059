@@ -187,4 +187,72 @@ class Main{
     }
 }
 
-7. 
+7. Queue built in methods :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Queue<Integer> q = new LinkedList<>();
+        q.add(10);
+        q.add(30);
+        q.add(40);
+        q.add(50);
+        q.offer(20);
+        System.out.println(q);// 10 30 40 50 20
+        q.remove();// 30 40 50 20 -> removes 1st element
+        q.poll();// 40 50 20 true -> rmoves st element and if the op is successful , it returns true
+        System.out.println(q);
+        System.out.println(q.element());// 40 -> returns first element without removing ,
+        // throws exception if empty
+        System.out.println(q.peek());// 40 -> returns first element without removing ,
+        //throws null if the queue is empty
+        System.out.println(q.size());// 3
+        System.out.println(q.isEmpty());// false
+        System.out.println(q.contains(20));// true
+        q.clear();// emptied
+        System.out.println(q.isEmpty());// true
+    }
+}
+
+8. stack built in methods :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        Stack<Integer> st = new Stack<>();
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        for(int i=0;i<n;i++){
+            st.push(sc.nextInt());//10 20 30 40 50
+        }
+        st.pop();//10 20 30 40 - last element is removed
+        System.out.print(st.peek());//40 - top most element
+        System.out.print(st.empty());//false
+        System.out.print(st.search(10));//index 0
+        st.add(400);//10 20 30 40 400
+        System.out.print(st.get(1));
+        st.set(1, 100);//replaces 1st index - 10 100 30 40 400
+        System.out.print(st);
+        System.out.print(st.contains(100));//true
+        st.remove(1);//removes value of index 1 - 10 30 40 400
+        System.out.print(st);
+        st.remove(Integer.valueOf(400));//10 30 40
+        System.out.print(st);
+        System.out.print(st.size());//3
+        System.out.println(st.firstElement());//10 - bottom element
+        st.clear();//empty
+        System.out.println(st.isEmpty());//true
+    }
+}
+
+9. Priority Queue :
+import java.util.*;
+class Main{
+    public static void main (String[] args) {
+        PriorityQueue<Integer> q = new PriorityQueue<>();
+        q.add(10);
+        q.add(30);
+        q.add(40);
+        q.add(50);
+        q.add(20);
+        System.out.println(q);
+        }
+    }
