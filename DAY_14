@@ -80,7 +80,7 @@ class Main
 5
 //The factorial of 5 is: 120
 
-3. FIBONACCI SERIES
+5. FIBONACCI SERIES
 import java.util.*;
 class Main
 {
@@ -102,7 +102,7 @@ class Main
 8
 //The fibonacci term of 8 is: 21
 
-4. MCQ
+6. MCQ
 import java.util.*;
 class Main
 {
@@ -121,4 +121,37 @@ class Main
 //OUTPUT
 //*******
 
-5. 
+7.Product of the Digit:
+import java.util.*;
+class Main{
+    static int p(int n){
+        if(n==0)
+        return 1;
+        int r=p(n/10);
+        return r*(n%10);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int ans = p(n);
+        System.out.print("Product of Digit: "+ans);
+    }
+}
+
+
+8.Power of the Given number:
+import java.util.*;
+class Main{
+    static int pow(int n,int m){
+       if(m==0)
+       return 1;
+       return n*pow(n,m-1);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int m = sc.nextInt();
+        int ans = pow(n,m);
+        System.out.print(""+ans);
+    }
+} 
