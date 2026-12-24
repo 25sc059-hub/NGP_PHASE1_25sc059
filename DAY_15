@@ -47,4 +47,94 @@ class Main{
 10 50 30 20 40
 //50
 
-3. 
+3. REVERSE THE ARRAY(RECURSION)
+import java.util.*;
+class Main{
+    static void rev(int arr[],int s,int e){
+        if(s>=e)
+            return;
+        int temp = arr[s];
+        arr[s]=arr[e];
+        arr[e]=temp;
+        rev(arr,s+1,e-1);
+    }
+    public static void main(String[] args){
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int arr[] = new int[n];
+        for(int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        int s=0,e=n-1;
+        rev(arr,s,e);
+        for(int i:arr)
+        System.out.print(i+" ");
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5
+//5 4 3 2 1
+
+4. COUNT THE CONCECUTIVE ZEROS
+import java.util.Scanner;
+public class Main {
+    public static int mcz(int arr[], int n, int m, int fm) {
+        if (n == 0) {
+            return fm;
+        }
+        if (arr[n - 1] == 0) {
+            m++;
+            if (m > fm) {
+                fm = m;
+            }
+        } else {
+            m = 0;
+        }
+        return mcz(arr, n - 1, m, fm);
+    }
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter the size of the array: ");
+        int n = sc.nextInt();
+        int[] arr = new int[n];
+        System.out.println("Enter the elements of the array:");
+        for (int i = 0; i < n; i++) {
+            arr[i] = sc.nextInt();
+        }
+        int result = mcz(arr, n, 0, 0);
+        System.out.println("Maximum consecutive zeros: " + result);
+        sc.close();
+    }
+}
+//OUTPUT
+Enter the size of the array: 5
+Enter the elements of the array:
+0 1 0 0 0
+//Maximum consecutive zeros: 3
+
+5. REVERSE A STRING(RECURSION)
+import java.util.*;
+class Main {
+	static void rev(char[] arr,int s,int e) {
+		if(s>=e)
+	    return;
+		char temp = arr[s];
+		arr[s] = arr[e];
+		arr[e] = temp;
+		rev(arr,s+1,e-1);
+	}
+	public static void main (String[] args) {
+		Scanner sc = new Scanner(System.in);
+		String n = sc.nextLine();
+        char arr[] = n.toCharArray();
+        rev(arr,0,arr.length-1);
+        System.out.print(new String(arr));
+
+	}
+}
+//OUTPUT
+hello
+//olleh
+
+6. 
