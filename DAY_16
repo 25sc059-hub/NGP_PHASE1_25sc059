@@ -259,4 +259,270 @@ class Main
     }
 }
 
-5. 
+5. MINIMUM ELEMENT IN LINKED LIST
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void ceo()
+    {
+        int min = Integer.MAX_VALUE;
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else
+        {
+            tail = head; 
+            while(tail!=null)
+            {
+                if((tail.data)<min)
+                min = tail.data;
+                tail = tail.next;
+            }
+        }
+        System.out.println("Minimum number in node: "+min);
+    }
+    public static void main (String[] args) 
+    {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d = sc.nextInt();
+        }
+        obj.ceo();
+    }
+}
+
+6. CHECKS FOR THE ELEMENT FOUND OR NOT
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head = n;
+            tail = n;
+        }
+        else
+        {
+            tail.next = n;
+            tail = n;
+        }
+    }
+    void ele(int element)
+    {
+        int flg=0;
+        if(head==null)
+        {
+            System.out.print("Linked List is Empty");
+            return;
+        }
+        else
+        {
+            Node tail = head; 
+            while(tail!=null)
+            {
+                if((tail.data)==element)
+                {
+                    flg++;
+                }
+                tail = tail.next;
+            }
+        }
+        if(flg==0)
+        System.out.println("Element not found");
+        else
+        System.out.print("Element found "+element);
+    }
+    public static void main (String[] args) 
+    {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d = sc.nextInt();
+        }
+        int element = sc.nextInt();
+        obj.ele(element);
+    }
+}
+
+7. DOUBLY LINKED LIST
+import java.util.*;
+class Node
+{
+    Node prev;
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.prev=null;
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node prev,head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Doubly linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d=sc.nextInt();
+        }
+        obj.display();
+    }
+}
+//OUTPUT
+1 2 3 4 5 -1
+//1 2 3 4 5
+
+8. REVERSE THE DOUBLY LINKED LIST(USING TRAVERSE TO END THEN REVERSE, USING 2 WHILE LOOPS)
+import java.util.*;
+class Node
+{
+    Node prev;
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.prev=null;
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node prev,head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void rev()
+    {
+        if(head==null)
+        {
+            System.out.print("Doubly linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            while(tail.next!=null)
+            {
+                tail=tail.next;
+            }
+            while(tail!=null)
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d=sc.nextInt();
+        }
+        obj.rev();
+    }
+}
+//OUTPUT
+1 2 3 4 5 -1
+//5 4 3 2 1 
+
+9. 
