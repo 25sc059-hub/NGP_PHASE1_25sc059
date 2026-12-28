@@ -525,4 +525,265 @@ class Main
 1 2 3 4 5 -1
 //5 4 3 2 1 
 
-9. 
+9. REVERSE THE DOUBLY LINKED LIST (USING TEMP, USING 1 WHILE LOOP)
+import java.util.*;
+class Node
+{
+    Node prev;
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.prev=null;
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node prev,head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void rev()
+    {
+        if(head==null)
+        {
+            System.out.print("Doubly linked list is empty");
+            return;
+        }
+        else
+        {
+            Node temp=tail;
+            while(temp!=null)
+            {
+                System.out.print(temp.data+" ");
+                temp=temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d=sc.nextInt();
+        }
+        obj.rev();
+    }
+}
+//OUTPUT
+1 2 3 4 5 -1
+//5 4 3 2 1 
+
+10. REVERSING THE DOUBLY LINKED LIST USING FOR LOOP
+import java.util.*;
+class Node
+{
+    Node prev;
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.prev=null;
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node prev,head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void rev()
+    {
+        if(head==null)
+        {
+            System.out.print("Doubly linked list is empty");
+            return;
+        }
+        else
+        {
+            Node temp=tail;
+            while(temp!=null)
+            {
+                System.out.print(temp.data+" ");
+                temp=temp.prev;
+            }
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            obj.insert(d);
+        }
+        obj.rev();
+    }
+}
+//OUTPUT
+5
+1 2 3 4 5
+//5 4 3 2 1 
+
+11. COUNT THE OCCURANCE OF A GIVEN NUMBER
+import java.util.*;
+class Node
+{
+    Node prev;
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.prev=null;
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node prev,head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+        }
+        else
+        {
+            tail.next=n;
+            n.prev=tail;
+            tail=n;
+        }
+    }
+    void occ(int o)
+    {
+        int count=0;
+        if(head==null)
+        {
+            System.out.print("Doubly linked list is empty");
+            return;
+        }
+        else
+        {
+            tail=head;
+            while(tail!=null)
+            {
+                if(tail.data==o)
+                count++;
+                tail=tail.next;
+            }
+        }
+        System.out.print("Occurance of a given number : "+count);
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        Main obj = new Main();
+        for(int i=0;i<n;i++)
+        {
+            int d = sc.nextInt();
+            obj.insert(d);
+        }
+        int o = sc.nextInt();
+        obj.occ(o);
+    }
+}
+//OUTPUT
+5
+1 2 3 1 4
+1
+//Occurance of a given number : 2
+
+12. CIRCULAR LINKED LIST DISPLAY (USING DO-WHILE LOOP)
+import java.util.*;
+class Node
+{
+    int data;
+    Node next;
+    Node(int d)
+    {
+        this.data=d;
+        this.next=null;
+    }
+}
+class Main
+{
+    Node head,tail;
+    void insert(int d)
+    {
+        Node n = new Node(d);
+        if(head==null)
+        {
+            head=n;
+            tail=n;
+            tail.next=head;
+        }
+        else
+        {
+            tail.next=n;
+            tail=n;
+            tail.next=head;
+        }
+    }
+    void display()
+    {
+        if(head==null)
+        {
+            System.out.print("Circular linked list is empty");
+            return;
+        }
+        else
+        {
+            Node tail=head;
+            do
+            {
+                System.out.print(tail.data+" ");
+                tail=tail.next;
+            }while(tail!=head);
+        }
+    }
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int d = sc.nextInt();
+        Main obj = new Main();
+        while(d!=-1)
+        {
+            obj.insert(d);
+            d=sc.nextInt();
+        }
+        obj.display();
+    }
+}
