@@ -407,7 +407,7 @@ class Node
 }
 class Main
 {
-    Node prev,head,tail;
+    Node head,tail;
     void insert(int d)
     {
         Node n = new Node(d);
@@ -472,7 +472,7 @@ class Node
 }
 class Main
 {
-    Node prev,head,tail;
+    Node head,tail;
     void insert(int d)
     {
         Node n = new Node(d);
@@ -541,7 +541,7 @@ class Node
 }
 class Main
 {
-    Node prev,head,tail;
+    Node head,tail;
     void insert(int d)
     {
         Node n = new Node(d);
@@ -606,7 +606,7 @@ class Node
 }
 class Main
 {
-    Node prev,head,tail;
+    Node head,tail;
     void insert(int d)
     {
         Node n = new Node(d);
@@ -672,7 +672,7 @@ class Node
 }
 class Main
 {
-    Node prev,head,tail;
+    Node head,tail;
     void insert(int d)
     {
         Node n = new Node(d);
