@@ -37,7 +37,7 @@ class stack
 		{
 			System.out.println("Stack Underflow");
 			return;
-		}
+		} 
 		System.out.print(arr[top] + " ");
 		System.out.println();
 	}
@@ -247,3 +247,85 @@ class Main
         System.out.print("invalid");
     }
 }
+
+4. QUEUE OPERATIONS
+import java.util.*;
+class Queue
+{
+    int rear,front;
+    int arr[];
+    int n;
+    Queue(int size)
+    {
+        this.n=size;
+        arr=new int[n];
+        this.rear=-1;
+        this.front=0;
+    }
+    void enqueue(int d)
+    {
+        if(rear==n-1)
+        {
+            System.out.println("Queue is Full");
+            return;
+        }
+        arr[++rear]=d;
+        System.out.println(arr[rear]+" ");
+    }
+    void dequeue()
+    {
+        if(front>rear)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        System.out.println(arr[front++]+" ");
+    }
+    void display()
+    {
+        if(front>rear)
+        {
+            System.out.println("Queue is Empty");
+            return;
+        }
+        for(int i=front;i<=rear;i++)
+            System.out.println(arr[i]+" ");
+    }
+}
+class Main
+{
+    public static void main (String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int size = sc.nextInt();
+        Queue q = new Queue(size);
+        while(true)
+        {
+            System.out.println("1.Enqueue");
+            System.out.println("2.Dequeue");
+            System.out.println("3.Display");
+            System.out.println("4.Exit");
+            System.out.print("Enter the choice: ");
+            int c = sc.nextInt();
+            switch(c)
+            {
+                case 1:
+                    System.out.print("Enter the element to be insert: ");
+                    int d = sc.nextInt();
+                    q.enqueue(d);
+                    break;
+                case 2:
+                    q.dequeue();
+                    break;
+                case 3:
+                    q.display();
+                    break;
+                case 4:
+                    return;
+                default:
+                System.out.println("Invalid choice");
+            }
+        }
+    }
+}
+
+5. 
