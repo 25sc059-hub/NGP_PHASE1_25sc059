@@ -1,4 +1,4 @@
-1. STACK OPERATIONS
+1. STACK ARRAY
 import java.util.*;
 class stack 
 {
@@ -96,7 +96,7 @@ public class Main
 	}
 }
 
-2. STACK OPERATIONS (USING NODE)
+2. STACK LINKED LIST
 import java.util.*;
 class Node
 {
