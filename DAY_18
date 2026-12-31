@@ -1,4 +1,4 @@
-1. STACK ARRAY
+1. STACK USING ARRAY
 import java.util.*;
 class stack 
 {
@@ -96,7 +96,7 @@ public class Main
 	}
 }
 
-2. STACK LINKED LIST
+2. STACK USING LINKED LIST
 import java.util.*;
 class Node
 {
@@ -248,7 +248,7 @@ class Main
     }
 }
 
-4. QUEUE OPERATIONS
+4. QUEUE USING ARRAY
 import java.util.*;
 class Queue
 {
